@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> Image Gallery</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>My Creative Gallery</h1>
+    <p>Explore the World of Creativity</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#about">About</a>
+</nav>
+
+<section id="home">
+    <h2>Welcome to My Image Gallery</h2>
+    <p>Discover beautiful art, photography creativity and food items.</p>
+</section>
+
+<section id="gallery">
+
+    <h2>My Creative Gallery</h2>
+
+    <div id="main-categories">
+
+        <div class="category-card" data-category="art">
+            <h3>🎨 Art & Design</h3>
+        </div>
+
+        <div class="category-card" data-category="food">
+            <h3>🍕 Food Items</h3>
+        </div>
+
+        <div class="category-card" data-category="nature">
+            <h3>🌿 Nature</h3>
+        </div>
+
+        <div class="category-card" data-category="photography">
+            <h3>📸 Photography</h3>
+        </div>
+
+    </div>
+
+<div id="subcategories" hidden>
+
+    <button id="back-main">← Back</button>
+
+    <h2 id="main-title"></h2>
+
+    <div id="subcategory-list"></div>
+
+</div>
+
+<div id="image-section" hidden>
+
+    <button id="back-sub">← Back to Categories</button>
+
+    <h2 id="category-title"></h2>
+
+
+<div id="image-filters">
+
+    <button class="filter-btn active" data-filter="all">All</button>
+
+    <button class="filter-btn" data-filter="portrait">Portrait</button>
+
+    <button class="filter-btn" data-filter="landscape">Landscape</button>
+
+    <button class="filter-btn" data-filter="square">Square</button>
+
+</div>
+
+<p id="filter-message" hidden>
+    No images found in this category!
+</p>
+
+    <div id="image-container"></div>
+
+</div>
+
+</section>
+
+
+<div id="lightbox" class="lightbox" hidden>
+
+    <button id="close-lightbox">✖</button>
+
+    <button id="prev-image">❮</button>
+
+    <img id="lightbox-image" src="" alt="Full Size Image">
+    <span id="image-counter">Image 1 of 1</span>
+
+    <button id="next-image">❯</button>
+
+</div>  
+
+<section id="about">
+
+    <h2>About My Creative Gallery</h2>
+
+    <p class="about-intro">
+        Welcome to My Creative Gallery – a place where creativity
+        meets technology!
+    </p>
+
+    <p>
+        This project is an interactive image gallery developed
+        using HTML, CSS and JavaScript. It showcases different
+        categories of images including Art & Design, Food Items,
+        Nature and Photography.
+    </p>
+
+    <div class="about-features">
+
+        <div class="about-card">
+            <h3>🎨 Creative Categories</h3>
+            <p>Explore different categories and subcategories.</p>
+        </div>
+
+        <div class="about-card">
+            <h3>🖼️ Interactive Gallery</h3>
+            <p>View images with lightbox and navigation controls.</p>
+        </div>
+
+        <div class="about-card">
+            <h3>📱 Responsive Design</h3>
+            <p>Enjoy the gallery on mobile, tablet and desktop.</p>
+        </div>
+
+    </div>
+
+    <p class="about-footer">
+        Designed with creativity and built with passion.
+    </p>
+
+</section>
+
+<footer>
+    <p>© 2026 My Creative Gallery. All Rights Reserved.</p>
+</footer>
+
+<script src="js/script.js"></script>
+</body>
+</html>
